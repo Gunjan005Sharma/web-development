@@ -279,7 +279,7 @@ h1 { margin: 0; font-size: 27px; line-height: 1.2; letter-spacing: -.7px; }
 
 .lesson-map { padding: 20px 18px 18px; }
 .lesson-map h3 { margin: 0 0 18px; font-size: 14px; }
-.path { position: relative; min-height: 332px; display: flex; flex-direction: column; justify-content: space-between; }
+.path { position: relative; display: flex; flex-direction: column; gap: 16px; }
 .path-line { position: absolute; left: 21px; top: 22px; bottom: 22px; width: 2px; background: #e5e7ec; }
 .path-node {
   position: relative;
@@ -300,7 +300,11 @@ h1 { margin: 0; font-size: 27px; line-height: 1.2; letter-spacing: -.7px; }
 .path-node.done b { color: var(--ink); }
 .path-node.current span { width: 48px; height: 48px; margin-left: -2px; background: var(--purple); color: #fff; box-shadow: 0 0 0 5px #ebe8fd, 0 7px 14px rgba(105,82,214,.24); }
 .path-node.current b { color: var(--purple); }
+.path-node.available span { background: #fff; color: var(--purple); box-shadow: 0 0 0 1px #cec7f3; }
+.path-node.available b { color: var(--ink); }
 .path-node.locked { opacity: .62; }
+.path-node:disabled { cursor: not-allowed; }
+.path-node:not(:disabled):hover b { color: var(--purple); }
 
 .arena-view h1, .leaderboard-view h1 { margin-bottom: 24px; }
 .arena-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -354,7 +358,7 @@ h1 { margin: 0; font-size: 27px; line-height: 1.2; letter-spacing: -.7px; }
   .stat-icon { width: 22px; height: 22px; }
   .content, .arena-view, .leaderboard-view { padding: 24px 18px 40px; }
   .lesson-grid { grid-template-columns: 1fr; }
-  .lesson-map { display: none; }
+  .lesson-map { display: block; }
   .challenge-card { padding: 20px 16px 18px; }
   .arena-grid { grid-template-columns: 1fr; }
 }
