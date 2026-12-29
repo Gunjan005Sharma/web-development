@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CppQuest - Learn C++</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#" aria-label="CppQuest home">
+      <span class="brand-mark">C++</span>
+      <span>CppQuest</span>
+    </a>
+
+    <nav class="nav" aria-label="Main navigation">
+      <button class="nav-item active" type="button" data-view="learn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10l8-6 8 6v10h-6v-6h-4v6H4Z"/></svg>
+        <span>Learn</span>
+      </button>
+      <button class="nav-item" type="button" data-view="arena">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>
+        <span>Arena</span>
+      </button>
+      <button class="nav-item" type="button" data-view="leaderboard">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10h4v10H5Zm5 0V4h4v16h-4Zm5 0v-7h4v7h-4Z"/></svg>
+        <span>Leaderboard</span>
+      </button>
+    </nav>
+
+    <div class="profile">
+      <div class="avatar">JS</div>
+      <div>
+        <strong>Java Sage</strong>
+        <span>Level 4</span>
+      </div>
+      <button class="more-button" type="button" aria-label="Profile options">•••</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="progress-wrap">
+        <div class="progress-copy">
+          <span>Chapter 1</span>
+          <strong id="chapterProgress">40%</strong>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="chapterFill"></div></div>
+      </div>
+      <div class="stats">
+        <div class="stat hearts"><span class="stat-icon">♥</span><strong id="hearts">5</strong></div>
+        <div class="stat streak"><span class="stat-icon">🔥</span><strong id="streak">12</strong></div>
+        <div class="stat xp"><span class="stat-icon">◆</span><strong id="xp">1,240</strong></div>
+      </div>
+    </header>
+
+    <section class="content" id="gameView">
+      <div class="lesson-heading">
+        <div>
+          <p class="eyebrow">Chapter 1 · The Basics</p>
+          <h1>Variables &amp; Data Types</h1>
+        </div>
+        <button class="sound-button" id="soundButton" type="button" aria-label="Toggle sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5-.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>
+        </button>
+      </div>
+
+      <div class="lesson-grid">
+        <article class="challenge-card">
+          <div class="challenge-top">
+            <span class="question-number" id="questionNumber">Question 3 of 5</span>
+            <span class="reward">+20 XP</span>
+          </div>
+
+          <h2 id="questionTitle">Complete the code to declare an integer variable:</h2>
+          <div class="code-block" id="codeBlock" aria-label="Code question">
+            <span class="line-number">1</span>
+            <code><span id="codePrefix">#include &lt;iostream&gt;</span></code>
+            <span class="line-number">2</span>
+            <code><span id="codePrefix2">int main() {</span></code>
+            <span class="line-number">3</span>
+            <code><span class="blank-line" id="blankLine"><span class="code-blank" id="codeBlank">&nbsp;&nbsp;&nbsp;&nbsp;_____</span> score = 100;</span></code>
+            <span class="line-number">4</span>
+            <code>&nbsp;&nbsp;return 0;</code>
+            <span class="line-number">5</span>
+            <code>}</code>
+          </div>
+
+          <div class="answers" id="answers" role="radiogroup" aria-label="Answer choices"></div>
+
+          <div class="feedback" id="feedback" aria-live="polite"></div>
+          <button class="check-button" id="checkButton" type="button" disabled>Check Answer</button>
+        </article>
+
+        <aside class="lesson-map">
+          <h3>Chapter Path</h3>
+          <div class="path">
+            <div class="path-line"></div>
+            <button class="path-node done" type="button" aria-label="Completed lesson: Hello World"><span>✓</span><b>Hello World</b></button>
+            <button class="path-node done" type="button" aria-label="Completed lesson: Output"><span>✓</span><b>Output</b></button>
+            <button class="path-node current" type="button" aria-label="Current lesson: Data Types"><span>3</span><b>Data Types</b></button>
+            <button class="path-node locked" type="button" aria-label="Locked lesson: Operators"><span>4</span><b>Operators</b></button>
+            <button class="path-node locked" type="button" aria-label="Locked lesson: Boss Challenge"><span>★</span><b>Boss Challenge</b></button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="arena-view" id="arenaView" hidden>
+      <p class="eyebrow">Practice Mode</p>
+      <h1>Choose your arena</h1>
+      <div class="arena-grid">
+        <button class="arena-card" type="button"><span>01</span><h2>Syntax Sprint</h2><p>Fix 10 code mistakes before time runs out.</p></button>
+        <button class="arena-card" type="button"><span>02</span><h2>Loop Lab</h2><p>Build loops and predict their output.</p></button>
+        <button class="arena-card locked-card" type="button"><span>🔒</span><h2>Pointer Palace</h2><p>Unlock after completing Chapter 3.</p></button>
+      </div>
+    </section>
+
+    <section class="leaderboard-view" id="leaderboardView" hidden>
+      <p class="eyebrow">This week</p>
+      <h1>Leaderboard</h1>
+      <div class="leaderboard">
+        <div class="rank-row"><span class="rank">1</span><div class="rank-avatar purple">AK</div><strong>Array Knight</strong><b>2,840 XP</b></div>
+        <div class="rank-row"><span class="rank">2</span><div class="rank-avatar blue">LC</div><strong>Loop Captain</strong><b>2,610 XP</b></div>
+        <div class="rank-row me"><span class="rank">3</span><div class="rank-avatar orange">JS</div><strong>Java Sage</strong><b>1,240 XP</b></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
