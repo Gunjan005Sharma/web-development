@@ -45,8 +45,8 @@
     <header class="topbar">
       <div class="progress-wrap">
         <div class="progress-copy">
-          <span>Chapter 1</span>
-          <strong id="chapterProgress">40%</strong>
+          <span id="chapterLabel">Chapter 1</span>
+          <strong id="chapterProgress">0%</strong>
         </div>
         <div class="progress-track"><div class="progress-fill" id="chapterFill"></div></div>
       </div>
@@ -60,8 +60,8 @@
     <section class="content" id="gameView">
       <div class="lesson-heading">
         <div>
-          <p class="eyebrow">Chapter 1 · The Basics</p>
-          <h1>Variables &amp; Data Types</h1>
+          <p class="eyebrow" id="chapterEyebrow">Chapter 1 · The Basics</p>
+          <h1 id="chapterTitle">Variables &amp; Data Types</h1>
         </div>
         <button class="sound-button" id="soundButton" type="button" aria-label="Toggle sound">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5-.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>
@@ -71,11 +71,11 @@
       <div class="lesson-grid">
         <article class="challenge-card">
           <div class="challenge-top">
-            <span class="question-number" id="questionNumber">Question 3 of 5</span>
+            <span class="question-number" id="questionNumber">Question 1 of 5</span>
             <span class="reward">+20 XP</span>
           </div>
 
-          <h2 id="questionTitle">Complete the code to declare an integer variable:</h2>
+          <h2 id="questionTitle">Which keyword creates a whole-number variable?</h2>
           <div class="code-block" id="codeBlock" aria-label="Code question">
             <span class="line-number">1</span>
             <code><span id="codePrefix">#include &lt;iostream&gt;</span></code>
@@ -97,14 +97,7 @@
 
         <aside class="lesson-map">
           <h3>Chapter Path</h3>
-          <div class="path">
-            <div class="path-line"></div>
-            <button class="path-node done" type="button" aria-label="Completed lesson: Hello World"><span>✓</span><b>Hello World</b></button>
-            <button class="path-node done" type="button" aria-label="Completed lesson: Output"><span>✓</span><b>Output</b></button>
-            <button class="path-node current" type="button" aria-label="Current lesson: Data Types"><span>3</span><b>Data Types</b></button>
-            <button class="path-node locked" type="button" aria-label="Locked lesson: Operators"><span>4</span><b>Operators</b></button>
-            <button class="path-node locked" type="button" aria-label="Locked lesson: Boss Challenge"><span>★</span><b>Boss Challenge</b></button>
-          </div>
+          <div class="path" id="chapterPath" aria-label="Chapter list"></div>
         </aside>
       </div>
     </section>
