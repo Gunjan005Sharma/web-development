@@ -84,6 +84,149 @@ body {
   letter-spacing: 0.2px;
 }
 
+.login-area {
+  width: 420px;
+  text-align: center;
+}
+
+.facebook-mark {
+  display: block;
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 15px;
+}
+
+.login-area h1 {
+  margin: 0 0 56px;
+  color: #17191c;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 700;
+}
+
+.login-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.login-card input {
+  width: 100%;
+  height: 58px;
+  padding: 0 16px;
+  border: 1px solid #cfd1d5;
+  border-radius: 16px;
+  outline: none;
+  background: #fff;
+  color: #1c1e21;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+.login-card input::placeholder {
+  color: #65676b;
+  opacity: 1;
+}
+
+.login-card input:focus {
+  border-color: #0866ff;
+  box-shadow: 0 0 0 1px #0866ff;
+}
+
+.login-button {
+  height: 44px;
+  margin-top: 14px;
+  border: 0;
+  border-radius: 22px;
+  background: #e4e6eb;
+  color: #bec0c4;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.forgot-link {
+  display: block;
+  margin: 31px 0 0;
+  color: #0b0b0b;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.create-button {
+  width: 100%;
+  height: 44px;
+  margin-top: 59px;
+  border: 1px solid #0866ff;
+  border-radius: 22px;
+  background: #fff;
+  color: #0866ff;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.create-button:hover {
+  background: #f5f8ff;
+}
+
+.meta-brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 28px;
+  color: #050505;
+  font-size: 17px;
+  line-height: 20px;
+  font-weight: 700;
+}
+
+.meta-infinity {
+  position: relative;
+  width: 24px;
+  height: 14px;
+  display: inline-block;
+}
+
+.meta-infinity::before,
+.meta-infinity::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #0866ff;
+  border-radius: 50%;
+}
+
+.meta-infinity::before {
+  left: 1px;
+}
+
+.meta-infinity::after {
+  right: 1px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .page {
   min-height: 710px;
   width: 980px;
