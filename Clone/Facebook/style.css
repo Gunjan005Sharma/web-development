@@ -10,6 +10,80 @@ body {
   background: #fff;
 }
 
+.login-page {
+  min-height: 720px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 94px;
+  padding-top: 68px;
+}
+
+.qr-login {
+  width: 320px;
+  padding-top: 0;
+  text-align: center;
+}
+
+.qr-login h2 {
+  margin: 0 0 25px;
+  color: #aab0b7;
+  font-size: 16px;
+  line-height: 22px;
+  font-weight: 700;
+}
+
+.qr-frame {
+  width: 198px;
+  height: 198px;
+  margin: 0 auto;
+  padding: 9px;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.qr-artwork {
+  position: relative;
+  width: 178px;
+  height: 178px;
+  background: url("facebook-qr.png") center / 178px 178px no-repeat;
+}
+
+.qr-facebook-mark {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 42px;
+  height: 42px;
+  transform: translate(-50%, -50%);
+  border: 5px solid #fff;
+  border-radius: 10px;
+  background: #0866ff;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 34px;
+  line-height: 38px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.qr-instructions {
+  margin: 17px 0 0;
+  color: #aab0b7;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+.qr-code {
+  margin: 16px 0 0;
+  color: #9da3aa;
+  font-size: 22px;
+  line-height: 26px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
 .page {
   min-height: 710px;
   width: 980px;
