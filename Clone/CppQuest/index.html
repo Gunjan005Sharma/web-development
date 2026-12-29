@@ -25,6 +25,10 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg>
         <span>Arena</span>
       </button>
+      <button class="nav-item" type="button" data-view="practice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5m-2-12-4 14"/></svg>
+        <span>Practice</span>
+      </button>
       <button class="nav-item" type="button" data-view="leaderboard">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10h4v10H5Zm5 0V4h4v16h-4Zm5 0v-7h4v7h-4Z"/></svg>
         <span>Leaderboard</span>
@@ -62,6 +66,7 @@
         <div>
           <p class="eyebrow" id="chapterEyebrow">Chapter 1 · The Basics</p>
           <h1 id="chapterTitle">Variables &amp; Data Types</h1>
+          <p class="lesson-note" id="lessonNote"></p>
         </div>
         <button class="sound-button" id="soundButton" type="button" aria-label="Toggle sound">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4Zm12.5-.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12"/></svg>
@@ -92,6 +97,10 @@
           <div class="answers" id="answers" role="radiogroup" aria-label="Answer choices"></div>
 
           <div class="feedback" id="feedback" aria-live="polite"></div>
+          <div class="hint-row">
+            <button class="hint-button" id="hintButton" type="button">💡 Show a hint</button>
+            <p class="hint-text" id="hintText" aria-live="polite" hidden></p>
+          </div>
           <button class="check-button" id="checkButton" type="button" disabled>Check Answer</button>
         </article>
 
@@ -99,6 +108,53 @@
           <h3>Chapter Path</h3>
           <div class="path" id="chapterPath" aria-label="Chapter list"></div>
         </aside>
+      </div>
+    </section>
+
+    <section class="practice-view" id="practiceView" hidden>
+      <div class="practice-heading">
+        <div>
+          <p class="eyebrow">C++ Practice Lab · Runs locally in your browser</p>
+          <h1>Write, compile, and run C++</h1>
+          <p class="practice-intro">Your source stays in this browser. The first run downloads the WebAssembly compiler and its runtime assets.</p>
+        </div>
+        <label class="standard-picker">C++ standard
+          <select id="cppStandard">
+            <option value="gnu++20" selected>C++20</option>
+            <option value="gnu++17">C++17</option>
+            <option value="gnu++14">C++14</option>
+            <option value="gnu++11">C++11</option>
+            <option value="gnu++23">C++23</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="workspace-grid">
+        <section class="editor-card" aria-label="C++ code editor">
+          <div class="editor-toolbar">
+            <span class="file-tab"><span class="file-dot"></span> main.cpp</span>
+            <span class="editor-shortcuts">Tab to indent · Ctrl+Space for suggestions</span>
+          </div>
+          <div class="editor-shell">
+            <pre class="syntax-layer" aria-hidden="true"><code id="highlightCode"></code></pre>
+            <textarea id="codeEditor" aria-label="C++ source code" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off"></textarea>
+            <div class="autocomplete-menu" id="autocompleteMenu" role="listbox" hidden></div>
+          </div>
+          <div class="editor-footer">
+            <span id="editorStatus">C++ · Ready</span>
+            <button class="run-button" id="runButton" type="button">▶ Run code</button>
+          </div>
+        </section>
+
+        <section class="output-card" aria-label="Compiler output">
+          <div class="output-heading">
+            <strong>Output</strong>
+            <span id="compilerStatus" role="status">Compiler loads on first run</span>
+          </div>
+          <pre class="run-output" id="runOutput" aria-live="polite">Run your C++ program to see its output here.</pre>
+          <label class="stdin-label" for="stdinInput">Program input <span>stdin</span></label>
+          <textarea id="stdinInput" class="stdin-input" rows="2" placeholder="Optional input for std::cin"></textarea>
+        </section>
       </div>
     </section>
 
