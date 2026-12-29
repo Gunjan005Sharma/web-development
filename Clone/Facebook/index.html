@@ -7,13 +7,23 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="page">
-    <section class="intro" aria-label="About Facebook">
-      <h1>facebook</h1>
-      <p>Facebook helps you connect and share with the people in your life.</p>
+  <main class="login-page">
+    <section class="qr-login" aria-labelledby="qrHeading">
+      <h2 id="qrHeading">Logged in on your phone?</h2>
+      <div class="qr-frame" aria-label="Facebook login QR code">
+        <div class="qr-artwork"></div>
+      </div>
+      <p class="qr-instructions">Scan the QR code with your<br>phone's camera and enter this<br>code to log in.</p>
+      <p class="qr-code">JWV-GGM-XVPH</p>
     </section>
 
-    <section class="login-area">
+    <section class="login-area" aria-label="Log in to Facebook">
+      <svg class="facebook-mark" viewBox="0 0 48 48" role="img" aria-label="Facebook">
+        <circle cx="24" cy="24" r="24" fill="#0866ff"/>
+        <path d="M31.7 25.7l.8-5h-5.3v-3.2c0-1.4.7-2.7 2.9-2.7H33v-4.3c-1.2-.2-2.5-.4-3.8-.4-3.9 0-6.5 2.4-6.5 6.7v3.9h-4.5v5h4.5V38h5.5V25.7h3.5z" fill="#fff"/>
+      </svg>
+      <h1>Log in to Facebook</h1>
+
       <form class="login-card" id="loginForm">
         <label class="sr-only" for="login">Email address or phone number</label>
         <input id="login" name="login" type="text" placeholder="Email address or phone number" autocomplete="username" required>
@@ -22,13 +32,14 @@
         <input id="password" name="password" type="password" placeholder="Password" autocomplete="current-password" required>
 
         <button class="login-button" type="submit">Log in</button>
-        <a class="forgot-link" href="#">Forgotten password?</a>
-
-        <div class="divider"></div>
-        <button class="create-button" type="button">Create new account</button>
       </form>
 
-      <p class="create-page"><a href="#">Create a Page</a> for a celebrity, brand or business.</p>
+      <a class="forgot-link" href="#">Forgotten password?</a>
+      <button class="create-button" type="button">Create new account</button>
+      <div class="meta-brand" aria-label="Meta">
+        <span class="meta-infinity" aria-hidden="true"></span>
+        <span>Meta</span>
+      </div>
     </section>
   </main>
 
@@ -37,16 +48,12 @@
       <div class="languages">
         <a href="#">English (UK)</a>
         <a href="#">हिन्दी</a>
-        <a href="#">मराठी</a>
         <a href="#">اردو</a>
         <a href="#">ਪੰਜਾਬੀ</a>
         <a href="#">বাংলা</a>
         <a href="#">ગુજરાતી</a>
-        <a href="#">தமிழ்</a>
-        <a href="#">తెలుగు</a>
-        <a href="#">മലയാളം</a>
-        <a href="#">ಕನ್ನಡ</a>
-        <button type="button" aria-label="Show more languages">+</button>
+        <a href="#">मराठी</a>
+        <a href="#" class="more-languages">More languages…</a>
       </div>
       <div class="footer-divider"></div>
       <nav class="links" aria-label="Footer">
@@ -55,18 +62,29 @@
         <a href="#">Messenger</a>
         <a href="#">Facebook Lite</a>
         <a href="#">Video</a>
-        <a href="#">Places</a>
-        <a href="#">Games</a>
-        <a href="#">Marketplace</a>
         <a href="#">Meta Pay</a>
         <a href="#">Meta Store</a>
         <a href="#">Meta Quest</a>
+        <a href="#">Ray-Ban Meta</a>
+        <a href="#">Meta AI</a>
+        <a href="#">Muse</a>
         <a href="#">Instagram</a>
         <a href="#">Threads</a>
-        <a href="#">Fundraisers</a>
-        <a href="#">Services</a>
       </nav>
-      <p class="copyright">Meta © 2026</p>
+      <nav class="links policy-links" aria-label="Privacy and information">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Privacy Centre</a>
+        <a href="#">About</a>
+        <a href="#">Create ad</a>
+        <a href="#">Create Page</a>
+        <a href="#">Developers</a>
+        <a href="#">Careers</a>
+        <a href="#">Cookies</a>
+        <a href="#">AdChoices</a>
+        <a href="#">Terms</a>
+        <a href="#">Help</a>
+      </nav>
+      <a class="contact-link" href="#">Contact uploading and non-users</a>
     </div>
   </footer>
 </body>
